@@ -1,0 +1,27 @@
+{
+    "theme_color": "#8936FF",
+    "background_color": "#2EC6FE",
+    "icons": [
+        {
+            "purpose": "maskable",
+            "sizes": "512x512",
+            "src": "maskable-icon.png",
+            "type": "image/png"
+        },
+        {
+            "purpose": "any",
+            "sizes": "512x512",
+            "src": "maskable-icon.png",
+            "type": "image/png"
+        }
+    ],
+    "orientation": "any",
+    "display": "fullscreen",
+    "dir": "auto",
+    "lang": "pt-BR",
+    "name": "My Today's Music",
+    "short_name": "Today's music",
+    "start_url": ".",
+    "description": "Este App te recomendará a sua música do dia! Ouça agora! "
+}
+

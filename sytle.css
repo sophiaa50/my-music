@@ -1,0 +1,83 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),    
+url("Image.jpg") ;
+background-size: cover; /* Faz a imagem ocupar a tela toda */
+background-repeat: no-repeat; 
+background-position: center;
+height: 100vh;
+color :white;
+text-align: center;
+padding: 50px;
+align-items: center;
+justify-content: center;
+display: flex;
+}
+.login {
+
+        font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),    
+url("Image.jpg") ;
+background-size: cover; /* Faz a imagem ocupar a tela toda */
+background-repeat: no-repeat; 
+background-position: center;
+color :white;
+text-align: center;
+padding: 50px;
+
+}
+
+.container {
+    
+    width: 300px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(5px);align-items: center;
+    text-align: center;
+    
+
+}
+
+.card {
+     background: rgba(34,34,34,0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    display: inlide-block;
+    min-width: 300px;
+}
+
+a {
+    display: inlide-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #422e88;
+    color: white;
+    text-decoration:#0d092e;
+    border-radius: 10px;
+    transition: 2s;
+    
+
+}
+
+a:hover{
+    background: #210d41;
+}
+
+button {
+    margin-top:20px;
+    padding:10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #422e88;
+    color:white;
+    font-size: 16px;
+cursor: pointer;
+transition: 2s;
+}
+
+button:hover {
+    background: #210d41;
+}

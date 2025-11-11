@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang = "pt-BR">
+<head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff5733">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Today's Music </title>
+<link rel="stylesheet" href="sytle.css">
+</head>
+
+<body>
+    <div id="login"> <div class="container">
+
+<h3> FAÇA SEU LOGIN </h3>
+
+<input type="email" id="email" placeholder="Digite seu email"> <br>  <br> 
+<input type="password" id="password" placeholder="Digite a sua senha"> <br>
+<button onclick="fazerLogin()"> Entrar </button>
+<p id="mensagem"> </p>
+<!-- Acho que o senhor vai testar professor o usuario é: sophiaalessandra93@gmail.com, senha: 123456-->
+
+</div> </div>
+
+    <main id="telaPrincipal" style="display: none;">
+
+
+<h1> 🎶DESCUBRA A SUA MÚSICA DE HOJE!
+</h1> <br> 
+<div class="card" id="music-card">
+<h1> A Sua Música É: </h1>
+<h2 id="music-title"> </h2>
+<a id="music-link"
+target="_blank"> Ouça agora no Youtube </a> 
+<br> <br> <br>
+<a id="translation-link" target="_blank"> Ver a letra da música</a>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<button onclick= "trocarMusica()">Trocar Sua Música</button>
+</div>
+</main>
+
+<script src="botoes.js">
+    </script>
+
+    <script>
+
+if("serviceWorker" in navigator) {
+navigator.serviceWorker.register("service-worker.js")
+.then(()  =>console.log("O service worker está registrado")) 
+.catch(err => console.log("Erro no registro do service worker", err)); 
+}
+
+</script>
+<script src="https://www.gstatic.com/firebasejs/12.5.0/firebase-app-compat.js"> </script>
+<script src="https://www.gstatic.com/firebasejs/12.5.0/firebase-auth-compat.js"> </script>
+
+<script>
+ 
+  const firebaseConfig = {
+    apiKey: "AIzaSyD6NBTDg4i8VYj70c0aty0_f7zFhrjhjWA",
+    authDomain: "my-music-app-42db9.firebaseapp.com",
+    projectId: "my-music-app-42db9",
+    storageBucket: "my-music-app-42db9.firebasestorage.app",
+    messagingSenderId: "811470918165",
+    appId: "1:811470918165:web:4f7e2713f0869a9c3f741c"
+  };
+   firebase.initializeApp(firebaseConfig);
+
+</script> 
+
+</body>
+</html>
+
